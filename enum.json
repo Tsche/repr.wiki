@@ -1,0 +1,2 @@
+{"librepr::enum_names<Foo>": [{"commit": "09b2f72", "timestamp": "2024-02-20 07:48:14", "results": {"recursive": 462293, "chunked": 298658, "chunked_pack": 103849, "magic_enum": 258368}}], "librepr::enum_name<Foo>": [{"commit": "09b2f72", "timestamp": "2024-02-20 07:48:14", "results": {"recursive": 2386, "chunked": 2519, "chunked_pack": 2471, "magic_enum": 14208}}]}
+
